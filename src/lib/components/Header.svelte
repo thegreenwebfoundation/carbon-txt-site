@@ -8,7 +8,7 @@
 	<div class="annoucement-banner bg-green-200 border-b-2">
 		<div class="container mx-auto px-2 sm-px-4 bg-green-200">
 			<p class="py-6 text-center">
-				🌱 Just released! carbon.txt v0.6, with support for certification schemes! <a href="https://www.thegreenwebfoundation.org/news/carbon-txt-v0-6-certification-schemes-measurement-data-and-more/" target="_blank">Learn more at our blog</a>. 🌱
+				🌱 Just released! The <a href="https://wordpress.org/plugins/carbon-txt/" target="_blank">carbon.txt plugin for Wordpress</a> &ndash; <a href="https://www.thegreenwebfoundation.org/news/announcing-the-carbon-txt-plugin-for-wordpress/" target="_blank">Learn more at our blog</a>. 🌱
 			</p>
 		</div>
 	</div>
