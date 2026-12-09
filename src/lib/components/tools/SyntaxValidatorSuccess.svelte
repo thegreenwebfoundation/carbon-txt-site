@@ -272,6 +272,12 @@
 			{/if}
 		</div>
 	</section>
+  <section>
+    <div class="prose mb-8 max-w-full w-full">
+      <Heading level={2}>Is this your site?</Heading>
+      <p>Share your sustainability data with your visitors and social media followers with <a href="https://drive.google.com/drive/u/2/folders/1ytj8Yd00TKwPwbcV0AT2tfWbErQDfhpn">our media kit</a>.</p>
+    </div>
+  </section>
   <SyntaxValidatorHelp />
 	{#if text_contents?.length > 0}
 		<div class="prose mb-4 max-w-full w-full">

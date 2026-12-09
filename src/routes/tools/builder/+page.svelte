@@ -129,7 +129,7 @@ services = [${upstreamsContent}]`
 
 			<div class="max-w-100" id="output">
         <Heading level={2} class="">Your carbon.txt file</Heading>
-        <p>Use the form below to enter your data, and the code here will update automatically. When you're done you can download or copy the completed carbon.txt file.</p>
+        <p>Use the form below to enter your data, and the code here will update automatically.</p><p>When you're done you can download or copy the completed carbon.txt file, upload it to your site, and <a href="/tools/validator">check it with our validator tool</a>.</p>
 				<Code lang="toml" code={outputCode} />
 				<div class="mx-auto flex justify-center items-center flex-wrap mb-16">
 					<button class="btn mx-auto min-w-[20ch] block mx-auto" on:click={downloadFile}>Download file</button>
