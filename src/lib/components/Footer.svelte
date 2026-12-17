@@ -14,6 +14,14 @@
 			</div>
 
 			<div class="flex gap-[2rem] flex-wrap justify-start">
+        <div class="flex flex-col gap-3">
+          <a href="https://carbontxt.org/check/carbontxt.org" target="_blank">
+	          <img src="/media-kit/web-badge.png"
+                 alt="Digital sustainability matters: Discover our data and policy."
+                 width="200" height="95" />
+          </a>
+          <p class="text-xs">Get a carbon.txt badge for your <br />site with our <a href="/media-kit">media kit</a>.</p>
+        </div>
 				<div class="flex flex-col gap-3">
 					<p class="text-xl mb-0">Green Web Foundation</p>
 					<ul>
