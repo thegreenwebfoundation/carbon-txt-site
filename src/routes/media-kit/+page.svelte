@@ -12,8 +12,8 @@
 </a>`;
 </script>
 <SEO title="Media kit" />
-<section class="container mx-auto pt-6 md:pt-8 px-2 sm:px-4 border-b-2 last:border-0 border-neutral-200 prose">
-	<div class="w-100 mb-[5rem] pt-[2.5rem]">
+<section class="container mx-auto pt-6 md:pt-8 px-2 sm:px-4 border-b-2 last:border-0 border-neutral-200">
+	<div class="w-100 mb-[5rem] pt-[2.5rem] prose">
 		<Heading level={1}>Carbon.txt media kit</Heading>
 
     <p>The carbon.txt media kit allows you to publicly signal your commitment to digital sustainability and transparency, and to make the sustainability data in your carbon.txt file visible: on your own site, on social media, and elsewhere.</p>
@@ -63,7 +63,7 @@
     <p>Replace <strong>greenweb.org</strong> in this address with your own domain to get the checker page for your site.</p>
 
 
-    <p>If you need to include HTML code in a template to do this, it should look something like the following, <strong>replacing the domain of your site, and the address of the image file with the correct values for your site</strong>:</p>
+    <p>If you need to include HTML code in a template to do this, it should look something like the following, <strong>replacing the domain of your site, and the address of the image file, with the correct values for your site</strong>:</p>
 
     <Code lang="html" code={badgeEmbedCode} />
 
